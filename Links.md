@@ -1,5 +1,7 @@
 ### OpenMP
 
+* OpenMP standard http://openmp.org/mp-documents/OpenMP4.0.0.Examples.pdf
+
 * https://software.intel.com/en-us/videos/avoid-common-fortran-parallelization-mistakes-with-the-help-of-intel-advisor-xe
 
 * https://software.intel.com/en-us/articles/threading-fortran-applications-for-parallel-performance-on-multi-core-systems/
