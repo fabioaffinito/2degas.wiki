@@ -2,12 +2,12 @@
 
  Example:
 
-`#IFDEF _DEVEL
+`#IFDEF _DEVEL`
 
---- new version of the code
+`--- new version of the code`
 
-#ELSE
+`#ELSE`
 
---- old version of the code
+`--- old version of the code`
 
-#ENDIF`
+`#ENDIF`
